@@ -1,0 +1,53 @@
+{
+ "updatedAt": "2026-12-05T13:43:08.003Z",
+ "live": [
+  {
+   "sourceId": "pwhl",
+   "source": "PWHL",
+   "sports": [
+    "hockey"
+   ],
+   "videoId": "yIusXeEzjKo",
+   "title": "PWHL: Seattle Torrent at Vancouver Goldeneyes - December 5, 2026",
+   "status": "upcoming",
+   "embeddable": true
+  },
+  {
+   "sourceId": "pac12",
+   "source": "Pac-12",
+   "sports": [
+    "soccer",
+    "volleyball"
+   ],
+   "videoId": "cQHSrE97r0A",
+   "title": "WOMEN'S BASKETBALL: Utah State vs. San Jose State | December 5, 2026",
+   "status": "upcoming",
+   "embeddable": true
+  },
+  {
+   "sourceId": "nzc",
+   "source": "New Zealand Cricket",
+   "sports": [
+    "cricket"
+   ],
+   "videoId": "usS0ZNrccB0",
+   "title": "LIVE 🔴 Ngahere v Moana | Women’s Tri-Series",
+   "status": "upcoming",
+   "embeddable": true
+  },
+  {
+   "sourceId": "jleague",
+   "source": "J.LEAGUE International",
+   "sports": [
+    "soccer"
+   ],
+   "videoId": "HXSjntdw6-c",
+   "title": "Sanfrecce Hiroshima v Vissel Kobe - Live Match | J.League",
+   "status": "upcoming",
+   "embeddable": true
+  }
+ ],
+ "errors": [],
+ "blocked": [],
+ "checked": 10
+}
