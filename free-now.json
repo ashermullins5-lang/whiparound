@@ -1,0 +1,42 @@
+{
+ "updatedAt": "2026-12-19T14:45:37.222Z",
+ "live": [
+  {
+   "sourceId": "whl",
+   "source": "WHL",
+   "sports": [
+    "hockey"
+   ],
+   "videoId": "1AtgzH-2zxI",
+   "title": "Edmonton Oil Kings @ Red Deer Rebels — Saturday, Dec 19",
+   "status": "upcoming",
+   "embeddable": true
+  },
+  {
+   "sourceId": "pwhl",
+   "source": "PWHL",
+   "sports": [
+    "hockey"
+   ],
+   "videoId": "Z81pLUAtrIo",
+   "title": "PWHL: Vancouver Goldeneyes at Detroit Clutch - December 19, 2026",
+   "status": "upcoming",
+   "embeddable": true
+  },
+  {
+   "sourceId": "pac12",
+   "source": "Pac-12",
+   "sports": [
+    "soccer",
+    "volleyball"
+   ],
+   "videoId": "2PyqTMEKdKI",
+   "title": "WOMEN'S BASKETBALL: Utah State vs. San Diego | December 19, 2026",
+   "status": "upcoming",
+   "embeddable": true
+  }
+ ],
+ "errors": [],
+ "blocked": [],
+ "checked": 10
+}
