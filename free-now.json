@@ -1,0 +1,42 @@
+{
+ "updatedAt": "2026-12-26T14:39:49.109Z",
+ "live": [
+  {
+   "sourceId": "pwhl",
+   "source": "PWHL",
+   "sports": [
+    "hockey"
+   ],
+   "videoId": "CqDeqCxvMzc",
+   "title": "PWHL: Ottawa Charge at Montréal Victoire - December 26, 2026",
+   "status": "upcoming",
+   "embeddable": true
+  },
+  {
+   "sourceId": "pac12",
+   "source": "Pac-12",
+   "sports": [
+    "soccer",
+    "volleyball"
+   ],
+   "videoId": "zAn4tQRZ63k",
+   "title": "MEN'S BASKETBALL: Utah State vs. Pacific | December 29, 2026",
+   "status": "upcoming",
+   "embeddable": true
+  },
+  {
+   "sourceId": "nzc",
+   "source": "New Zealand Cricket",
+   "sports": [
+    "cricket"
+   ],
+   "videoId": "7Qqrf0TIOeM",
+   "title": "LIVE 🔴 Auckland Aces v Central Stags | Super Smash 2026/27",
+   "status": "upcoming",
+   "embeddable": true
+  }
+ ],
+ "errors": [],
+ "blocked": [],
+ "checked": 10
+}
