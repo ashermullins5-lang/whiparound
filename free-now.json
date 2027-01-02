@@ -1,0 +1,42 @@
+{
+ "updatedAt": "2027-01-02T10:47:29.532Z",
+ "live": [
+  {
+   "sourceId": "pwhl",
+   "source": "PWHL",
+   "sports": [
+    "hockey"
+   ],
+   "videoId": "s8SzOtXdqzs",
+   "title": "PWHL: Ottawa Charge at Boston Fleet - January 2, 2027",
+   "status": "upcoming",
+   "embeddable": true
+  },
+  {
+   "sourceId": "pac12",
+   "source": "Pac-12",
+   "sports": [
+    "soccer",
+    "volleyball"
+   ],
+   "videoId": "9LHcd-drJJI",
+   "title": "WOMEN'S BASKETBALL: Texas State vs. Howard Payne | January 2, 2027",
+   "status": "upcoming",
+   "embeddable": true
+  },
+  {
+   "sourceId": "nzc",
+   "source": "New Zealand Cricket",
+   "sports": [
+    "cricket"
+   ],
+   "videoId": "q8PuIP504fQ",
+   "title": "LIVE 🔴 Wellington Blaze v Otago Sparks | Super Smash 2026/27",
+   "status": "upcoming",
+   "embeddable": true
+  }
+ ],
+ "errors": [],
+ "blocked": [],
+ "checked": 10
+}
